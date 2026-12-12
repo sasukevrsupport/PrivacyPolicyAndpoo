@@ -1,0 +1,135 @@
+# SASUKEVRs AI Tools terms**
+Terms of Service and Privacy Policy.
+
+Last updated: 12 December 2026
+
+Operator: SASUKEVR (I am not exposing my real name on the internet) 
+Contact: sasukevrsupport@gmail.com
+
+# Part 1: Terms of Service
+
+## 1. Acceptance
+By using this Discord bot, you agree to these Terms of Service.
+
+If you disagree with these terms, please stop using the bot.
+
+## 2. Service Description
+The bot provides access to AI-powered features using locally hosted Ollama models.
+
+Features may include:
+- Text generation. (I will try to run text gen for as long as possible)
+- Image analysis using vision models.
+- AI conversations.
+- Model selection and other AI-related commands.
+- (Human added): Image generation by simple models.
+
+Features may change or become unavailable.
+
+## 3. Acceptable Use
+You agree not to:
+- Abuse, exploit or intentionally disrupt the bot.
+- Attempt to access another user's private information.
+- Use the bot to violate applicable laws.
+- Spam commands or deliberately overload the service.
+- Attempt to compromise the host computer or its software.
+
+## 4. AI Limitations
+AI-generated responses may be inaccurate, incomplete or misleading.
+
+The service does not guarantee the accuracy of generated text, image descriptions or other outputs.
+
+Users should independently verify important information.
+
+## 5. Availability
+The bot runs using locally hosted infrastructure.
+
+It may become unavailable when the host computer is offline, restarting, updating or experiencing technical difficulties.
+
+No uptime guarantee is provided.
+
+## 6. Termination
+The operator may restrict or terminate access to the bot if these terms are violated or if necessary for security or maintenance.
+
+## 7. Changes
+These terms may be updated. Continued use after an update constitutes acceptance of the revised terms where legally permitted.
+
+## 8. Contact
+Questions about these terms can be sent to:
+
+sasukevrsupport@gmail.com
+
+---
+
+# Part 2: Privacy Policy
+
+## 1. Information We Process
+When you interact with the bot, it may process:
+
+- Discord user IDs.
+- Discord usernames and server information.
+- Messages submitted through bot commands.
+- Images and other attachments submitted for AI processing.
+- Technical information required to operate the bot.
+
+## 2. AI Processing
+Messages and images submitted for AI processing are forwarded to the operator's local Ollama installation.
+
+Vision models may analyse uploaded images.
+
+AI processing takes place on the host computer rather than being sent to an external AI inference provider, unless explicitly disclosed otherwise.
+
+## 3. Data Storage
+The intended design is to avoid permanently storing conversations or uploaded images.
+
+Temporary files may be created during processing.
+
+Operational logs may contain technical information, errors and command activity.
+
+Any actual retention periods and deletion behaviour should be documented here:
+
+well too bad I don't know what the hell im doing nor what retention settings are but your messages probably arnt logged (I used chatgpt to write all this so yeah. :sob:)
+
+## 4. AI Training
+User-submitted conversations and images are not intentionally collected for training AI models.
+
+## 5. Third-Party Services
+This service uses Discord to communicate with users.
+
+Discord processes information under its own Privacy Policy.
+
+Ollama is used for local AI inference.
+
+Other external services, if introduced, will be disclosed where relevant.
+
+## 6. Data Sharing
+User data is not intentionally sold or provided to advertisers.
+
+Information may be disclosed where required by applicable law.
+
+## 7. Data Security
+Reasonable technical measures are used to protect the bot and its host infrastructure.
+
+However, no internet-connected service can guarantee absolute security.
+
+## 8. Your Privacy Rights
+Depending on your location and applicable law, you may have rights to:
+
+- Request access to personal information.
+- Request correction of inaccurate information.
+- Request deletion of personal information.
+- Object to certain processing.
+- Request information about how your data is used.
+
+Contact:
+
+sasukevrsupport@gmail.com
+
+## 9. Policy Changes
+This policy may be updated when the bot's functionality, infrastructure or data practices change.
+
+The latest version will be made publicly available.
+
+## 10. Contact
+For privacy questions or data requests:
+
+
