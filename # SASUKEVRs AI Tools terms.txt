@@ -4,7 +4,7 @@ Terms of Service and Privacy Policy.
 Last updated: 12 December 2026
 
 Operator: SASUKEVR (I am not exposing my real name on the internet) 
-Contact: sasukevrsupport@gmail.com
+Contact: sasukevrsupport@gmail.com (had to create a gmail account just for this btw)
 
 # Part 1: Terms of Service
 
@@ -65,7 +65,7 @@ sasukevrsupport@gmail.com
 ## 1. Information We Process
 When you interact with the bot, it may process:
 
-- Discord user IDs.
+- Discord user IDs. (user ids are not dangerous, they only identify a user... not steal everything you have.)
 - Discord usernames and server information.
 - Messages submitted through bot commands.
 - Images and other attachments submitted for AI processing.
@@ -77,6 +77,7 @@ Messages and images submitted for AI processing are forwarded to the operator's 
 Vision models may analyse uploaded images.
 
 AI processing takes place on the host computer rather than being sent to an external AI inference provider, unless explicitly disclosed otherwise.
+(please dont upload NSFW PLEEEEEEEASEEEE i wont really check the images unless i need storage so yeah...)
 
 ## 3. Data Storage
 The intended design is to avoid permanently storing conversations or uploaded images.
@@ -97,7 +98,7 @@ This service uses Discord to communicate with users.
 
 Discord processes information under its own Privacy Policy.
 
-Ollama is used for local AI inference.
+Ollama is used for local AI inference. (Basically ChatGPT But more STUPID)
 
 Other external services, if introduced, will be disclosed where relevant.
 
